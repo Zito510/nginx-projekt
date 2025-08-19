@@ -1,0 +1,12 @@
+# System/Editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Node (falls du mal testweise npm nutzt)
+node_modules/
+
+# Sonstiges
+*.tmp
